@@ -1,0 +1,19 @@
+drive_controller_node:
+  ros__parameters:
+    can_interface: "can1"
+    right_motor_ids: [1, 10, 14]
+    left_motor_ids: [4, 8, 6,]
+    invert_left: true
+    invert_right: false
+    loop_rate_hz: 50.0
+    max_duty: 0.5
+    deadband: 0.05
+    cmd_vel_timeout: 0.5
+    max_linear: 1.0
+    max_angular: 1.0
+    max_ramp_delta: 0.05
+    status_period_ms: 50
+    motor_timeout: 1.0
+    debug_can_tx: false
+    debug_can_rx: false
+    test_mode: "full"

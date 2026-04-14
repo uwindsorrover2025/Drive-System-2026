@@ -1,0 +1,30 @@
+[1.146s] Invoking command in '/home/rover2026/Desktop/Drive System/ros2_ws/build/drive_controller': PYTHONPATH=/home/rover2026/Desktop/Drive System/ros2_ws/build/drive_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rover2026/Desktop/Drive System/ros2_ws/install/drive_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rover2026/Desktop/Drive System/ros2_ws/build/drive_controller/build --no-deps symlink_data
+[1.592s] running develop
+[1.823s] running egg_info
+[1.823s] creating drive_controller.egg-info
+[1.824s] writing drive_controller.egg-info/PKG-INFO
+[1.825s] writing dependency_links to drive_controller.egg-info/dependency_links.txt
+[1.825s] writing entry points to drive_controller.egg-info/entry_points.txt
+[1.825s] writing requirements to drive_controller.egg-info/requires.txt
+[1.826s] writing top-level names to drive_controller.egg-info/top_level.txt
+[1.826s] writing manifest file 'drive_controller.egg-info/SOURCES.txt'
+[1.829s] reading manifest file 'drive_controller.egg-info/SOURCES.txt'
+[1.830s] writing manifest file 'drive_controller.egg-info/SOURCES.txt'
+[1.833s] running build_ext
+[1.833s] Creating /home/rover2026/Desktop/Drive System/ros2_ws/install/drive_controller/lib/python3.10/site-packages/drive-controller.egg-link (link to .)
+[1.835s] Installing drive_controller script to /home/rover2026/Desktop/Drive System/ros2_ws/install/drive_controller/lib/drive_controller
+[1.836s] 
+[1.837s] Installed /home/rover2026/Desktop/Drive System/ros2_ws/build/drive_controller
+[1.837s] running symlink_data
+[1.838s] creating /home/rover2026/Desktop/Drive System/ros2_ws/install/drive_controller/share/ament_index
+[1.838s] creating /home/rover2026/Desktop/Drive System/ros2_ws/install/drive_controller/share/ament_index/resource_index
+[1.838s] creating /home/rover2026/Desktop/Drive System/ros2_ws/install/drive_controller/share/ament_index/resource_index/packages
+[1.838s] symbolically linking /home/rover2026/Desktop/Drive System/ros2_ws/build/drive_controller/resource/drive_controller -> /home/rover2026/Desktop/Drive System/ros2_ws/install/drive_controller/share/ament_index/resource_index/packages
+[1.838s] symbolically linking /home/rover2026/Desktop/Drive System/ros2_ws/build/drive_controller/package.xml -> /home/rover2026/Desktop/Drive System/ros2_ws/install/drive_controller/share/drive_controller
+[1.838s] creating /home/rover2026/Desktop/Drive System/ros2_ws/install/drive_controller/share/drive_controller/launch
+[1.839s] symbolically linking /home/rover2026/Desktop/Drive System/ros2_ws/build/drive_controller/launch/drive_controller_joy.launch.py -> /home/rover2026/Desktop/Drive System/ros2_ws/install/drive_controller/share/drive_controller/launch
+[1.839s] symbolically linking /home/rover2026/Desktop/Drive System/ros2_ws/build/drive_controller/launch/drive_controller.launch.py -> /home/rover2026/Desktop/Drive System/ros2_ws/install/drive_controller/share/drive_controller/launch
+[1.839s] creating /home/rover2026/Desktop/Drive System/ros2_ws/install/drive_controller/share/drive_controller/config
+[1.839s] symbolically linking /home/rover2026/Desktop/Drive System/ros2_ws/build/drive_controller/config/joy_teleop.yaml -> /home/rover2026/Desktop/Drive System/ros2_ws/install/drive_controller/share/drive_controller/config
+[1.839s] symbolically linking /home/rover2026/Desktop/Drive System/ros2_ws/build/drive_controller/config/drive_params.yaml -> /home/rover2026/Desktop/Drive System/ros2_ws/install/drive_controller/share/drive_controller/config
+[1.918s] Invoked command in '/home/rover2026/Desktop/Drive System/ros2_ws/build/drive_controller' returned '0': PYTHONPATH=/home/rover2026/Desktop/Drive System/ros2_ws/build/drive_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rover2026/Desktop/Drive System/ros2_ws/install/drive_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rover2026/Desktop/Drive System/ros2_ws/build/drive_controller/build --no-deps symlink_data

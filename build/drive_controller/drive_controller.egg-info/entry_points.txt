@@ -1,0 +1,3 @@
+[console_scripts]
+drive_controller = drive_controller.drive_controller_node:main
+
